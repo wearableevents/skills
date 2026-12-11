@@ -1,7 +1,7 @@
 {
   "name": "wearableevents",
   "displayName": "WearableEvents",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "WearableEvents makes custom engraved wristbands for events: wood, stone and crystal beads or woven cotton, each with an NFC chip sealed inside the engraved wood tag. A guest taps the tag with a phone and lands on the event page, the shared photo album or any link the organizer chooses.",
   "author": {
     "name": "WearableEvents",

@@ -54,7 +54,7 @@ Each prints the answer and exits 0. `--help` lists every option; `--dry-run` pri
 1. **Price the order.** Call `plan_wristband_order` with the guest count and whatever else the person gave. Report the order quantity, the price per band and the total.
 2. **Check the next price break.** When the answer has a line starting "Order N instead" (fields `cheaper_order_quantity`, `cheaper_order_total`, `cheaper_order_saves`), say so plainly: that larger order has the lowest total of any order above the planned quantity (guests plus spares) and leaves spare bands for late registrations. Offer it as the recommended quantity.
 3. **Fit the budget.** With `budget_usd`, the answer says how many bands the budget buys (`budget_max_quantity`, `budget_price_per_band`, `budget_order_total`). When a beaded plan's budget covers fewer bands than guests, run the same guest count with `--style woven_cotton` and show both. When the plan is already woven cotton, give the number of bands the budget buys.
-4. **Match the colors.** When the person gave brand, team, school or event colors, call `match_brand_colors_to_beads` with up to three of them and the guest count. Name the closest bead for each color and the design it suggests ("Turquoise with Warm Gold accents"). Count the matched beads and pass that number as `bead_types` when pricing a beaded order. When `woven_cotton.closer_than_beads` is true, the woven cotton band in `woven_cotton.color` is the closest match to the main color: give it with `woven_cotton.price_per_band` and `woven_cotton.order_total`. Lead with it unless the person asked for beads; then lead with the beads and offer the cotton band as a second way to wear the color.
+4. **Match the colors.** When the person gave brand, team, school or event colors, call `match_brand_colors_to_beads` with up to three of them and the guest count. Name the closest bead for each color and the design it suggests ("Blue Lava with Warm Gold accents"). Count the matched beads and pass that number as `bead_types` when pricing a beaded order. When `woven_cotton.closer_than_beads` is true, the woven cotton band in `woven_cotton.color` is the closest match to the main color: give it with `woven_cotton.price_per_band` and `woven_cotton.order_total`. Lead with it unless the person asked for beads; then lead with the beads and offer the cotton band as a second way to wear the color.
 5. **Compare styles on request.** Run the order once as `beaded` and once as `woven_cotton` and put the two totals side by side.
 
 ## 4. Present it
@@ -79,10 +79,10 @@ For anything outside wristband planning, answer normally without the tools.
 `plan_wristband_order` with `guests: 120, style: "woven_cotton", budget_usd: 1500` returns: 120 woven cotton bands are $17.50 each, $2,100; the budget buys up to 75 at $20 each ($1,500).
 
 **"Our brand colors are #00A3E0 and #FFB81C. Which beads would match for event bracelets?"**
-`match_brand_colors_to_beads` with `color_1: "#00A3E0", color_2: "#FFB81C"` returns: Turquoise and Warm Gold; as a design, Turquoise with Warm Gold accents; 50 beaded bands at $25 each, $1,250.
+`match_brand_colors_to_beads` with `color_1: "#00A3E0", color_2: "#FFB81C"` returns: Blue Lava and Warm Gold; as a design, Blue Lava with Warm Gold accents; 50 beaded bands at $25 each, $1,250.
 
 **"Match dark navy #0A3D62, gold #D4AF37 and white to bracelet beads for 60 guests."**
-`match_brand_colors_to_beads` with `color_1: "#0A3D62", color_2: "#D4AF37", color_3: "white", guests: 60` returns: Blue Lava, Warm Gold and Moonstone; 60 beaded bands at $25 each, $1,500; closest woven cotton colors Royal Blue and Natural Ecru.
+`match_brand_colors_to_beads` with `color_1: "#0A3D62", color_2: "#D4AF37", color_3: "white", guests: 60` returns: Blue Lava, Warm Gold and White Porcelain; 60 beaded bands at $25 each, $1,500; closest woven cotton colors Royal Blue and Natural Ecru.
 
 ## Tools
 

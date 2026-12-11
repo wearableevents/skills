@@ -8,7 +8,7 @@ This app brings the two questions every organizer asks first into the conversati
 
 Event Wristband Calculator. Give a guest count and get the order worked out from the published price list: bands to order, price per band, order total, cost per guest and the next price breaks. It spots the order sizes where a few more bands cost less in total (22 beaded bands are $990, 25 are $825), and with a budget it returns the largest order that budget buys ($1,500 buys 62 beaded bands at $24 each). Beaded or woven cotton, from 5 bands to 25,000.
 
-Bracelet Color Matcher. Give up to three brand, team, school or event colors as hex codes or color names and get the closest of 35 single-color bead materials for each one, ranked by the CIEDE2000 color-difference formula: turquoise, tiger's eye, amethyst, malachite, lava stone, sandalwood, bamboo, gold and silver spacers and more. It also names the closest woven cotton color, builds a bead design from the matches and prices it for the guest count.
+Bracelet Color Matcher. Give up to three brand, team, school or event colors as hex codes or color names and get the closest of 54 single-color bead materials for each one, ranked by the CIEDE2000 color-difference formula: turquoise, sodalite, amazonite, tiger's eye, amethyst, malachite, lava stone, sandalwood, ebony, bamboo, white porcelain, rose gold, gold and silver spacers and more. It also names the closest woven cotton color, builds a bead design from the matches and prices it for the guest count.
 
 Every answer links to the same tool on wearableevents.com with the numbers filled in, and from there to the 3D designer, where the band can be turned, engraved and sent for a free proof. Every band includes engraving on both faces of the wood tag, the NFC chip, a free event page with a shared album and live photo wall, and a proof to approve before paying. No sign-in is needed; both tools are read-only calculations and prices are in US dollars.
 
@@ -56,7 +56,7 @@ Real answers from the server (price list of 2026-07-04):
 > A budget of $1,500 buys up to 75 woven cotton bands at $20 each ($1,500).
 
 > **Our brand colors are #00A3E0 and #FFB81C. Which beads would match for event bracelets?**
-> Closest beads: Turquoise and Warm Gold. As a design: Turquoise with Warm Gold accents on an engraved wood tag. 50 beaded bands in this design: $25 each, $1,250 total.
+> Closest beads: Blue Lava and Warm Gold. As a design: Blue Lava with Warm Gold accents on an engraved wood tag. 50 beaded bands in this design: $25 each, $1,250 total.
 
 The same commands work from a terminal:
 
