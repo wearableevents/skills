@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.wearableevents/wearableevents",
+  "title": "WearableEvents",
+  "description": "Price custom NFC event wristbands for any guest count and match brand colors to bead materials.",
+  "version": "1.0.0",
+  "websiteUrl": "https://wearableevents.com/apps",
+  "repository": {
+    "url": "https://github.com/wearableevents/skills",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wearableevents.com/api/mcp"
+    }
+  ]
+}

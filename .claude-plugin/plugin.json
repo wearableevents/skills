@@ -1,0 +1,45 @@
+{
+  "name": "wearableevents",
+  "displayName": "WearableEvents",
+  "version": "1.0.0",
+  "description": "WearableEvents makes custom engraved wristbands for events: wood, stone and crystal beads or woven cotton, each with an NFC chip sealed inside the engraved wood tag. A guest taps the tag with a phone and lands on the event page, the shared photo album or any link the organizer chooses.",
+  "author": {
+    "name": "WearableEvents",
+    "email": "hello@wearableevents.com",
+    "url": "https://wearableevents.com/"
+  },
+  "homepage": "https://wearableevents.com/apps",
+  "repository": "https://github.com/wearableevents/skills",
+  "license": "MIT",
+  "keywords": [
+    "event wristband calculator",
+    "bracelet color matcher",
+    "custom event wristbands",
+    "event wristbands",
+    "custom wristbands for events",
+    "event wristband pricing",
+    "nfc wristbands for events",
+    "event bracelets",
+    "custom bracelets bulk",
+    "branded bracelets",
+    "company bracelets",
+    "beaded bracelets bulk",
+    "bead color combinations",
+    "bracelet color combinations",
+    "conference swag ideas",
+    "event giveaway ideas",
+    "wooden bead bracelet",
+    "keepsake bracelet"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://wearableevents.com/apps",
+  "supportUrl": "https://wearableevents.com/contact",
+  "privacyPolicyUrl": "https://wearableevents.com/privacy",
+  "termsOfServiceUrl": "https://wearableevents.com/terms",
+  "mcpServers": {
+    "wearableevents": {
+      "type": "http",
+      "url": "https://wearableevents.com/api/mcp"
+    }
+  }
+}

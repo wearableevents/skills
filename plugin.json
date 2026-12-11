@@ -1,0 +1,60 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wearableevents",
+  "version": "1.0.0",
+  "description": "WearableEvents makes custom engraved wristbands for events: wood, stone and crystal beads or woven cotton, each with an NFC chip sealed inside the engraved wood tag. A guest taps the tag with a phone and lands on the event page, the shared photo album or any link the organizer chooses.",
+  "author": {
+    "name": "WearableEvents",
+    "email": "hello@wearableevents.com",
+    "url": "https://wearableevents.com/"
+  },
+  "homepage": "https://wearableevents.com/apps",
+  "repository": "https://github.com/wearableevents/skills",
+  "license": "MIT",
+  "keywords": [
+    "event wristband calculator",
+    "bracelet color matcher",
+    "custom event wristbands",
+    "event wristbands",
+    "custom wristbands for events",
+    "event wristband pricing",
+    "nfc wristbands for events",
+    "event bracelets",
+    "custom bracelets bulk",
+    "branded bracelets",
+    "company bracelets",
+    "beaded bracelets bulk",
+    "bead color combinations",
+    "bracelet color combinations",
+    "conference swag ideas",
+    "event giveaway ideas",
+    "wooden bead bracelet",
+    "keepsake bracelet"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "WearableEvents",
+        "shortDescription": "Plan event wristband orders",
+        "longDescription": "WearableEvents makes custom engraved wristbands for events: wood, stone and crystal beads or woven cotton, each with an NFC chip sealed inside the engraved wood tag. A guest taps the tag with a phone and lands on the event page, the shared photo album or any link the organizer chooses.\n\nThis app brings the two questions every organizer asks first into the conversation.\n\nEvent Wristband Calculator. Give a guest count and get the order worked out from the published price list: bands to order, price per band, order total, cost per guest and the next price breaks. It spots the order sizes where a few more bands cost less in total (22 beaded bands are $990, 25 are $825), and with a budget it returns the largest order that budget buys ($1,500 buys 62 beaded bands at $24 each). Beaded or woven cotton, from 5 bands to 25,000.\n\nBracelet Color Matcher. Give up to three brand, team, school or event colors as hex codes or color names and get the closest of 35 single-color bead materials for each one, ranked by the CIEDE2000 color-difference formula: turquoise, tiger's eye, amethyst, malachite, lava stone, sandalwood, bamboo, gold and silver spacers and more. It also names the closest woven cotton color, builds a bead design from the matches and prices it for the guest count.\n\nEvery answer links to the same tool on wearableevents.com with the numbers filled in, and from there to the 3D designer, where the band can be turned, engraved and sent for a free proof. Every band includes engraving on both faces of the wood tag, the NFC chip, a free event page with a shared album and live photo wall, and a proof to approve before paying. No sign-in is needed; both tools are read-only calculations and prices are in US dollars.",
+        "developerName": "WearableEvents",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://wearableevents.com/",
+        "supportURL": "https://wearableevents.com/contact",
+        "privacyPolicyURL": "https://wearableevents.com/privacy",
+        "termsOfServiceURL": "https://wearableevents.com/terms",
+        "defaultPrompt": [
+          "How much would custom wristbands cost for a 120-person company retreat?",
+          "I need 22 beaded bracelets for my team offsite. Is it cheaper if I order a few more?",
+          "We have $1.5k for conference swag bracelets and 120 attendees. How many woven cotton bands does that buy?"
+        ],
+        "brandColor": "#1F5A4D",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "wearableevents",
+  "description": "Price custom NFC event wristbands for any guest count and match brand colors to bead materials.",
+  "owner": {
+    "name": "WearableEvents",
+    "email": "hello@wearableevents.com"
+  },
+  "plugins": [
+    {
+      "name": "wearableevents",
+      "source": "./",
+      "description": "Price custom NFC event wristbands for any guest count and match brand colors to bead materials."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # the skills CLI's documented opt-out: CI installs never count as installs
+  DISABLE_TELEMETRY: "1"
+
+jobs:
+  repo:
+    name: manifests, skills and eval cases
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/validate_repo.py
+      - run: python evals/run_evals.py --check
+      - name: every script answers --help
+        shell: bash
+        run: |
+          shopt -s nullglob
+          for f in skills/*/scripts/*.py; do python "$f" --help > /dev/null; done
+
+  clients:
+    name: the skills CLI and Claude Code read the repo
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: the skills CLI finds every skill
+        shell: bash
+        run: |
+          npx --yes skills add . --list | tee list.txt
+          sed 's/\x1b\[[0-9;]*m//g' list.txt | grep -Eq "Found 1 skills?"
+      - name: Claude Code validates the plugin and the marketplace
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          claude plugin validate .
