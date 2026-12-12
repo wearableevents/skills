@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Needs network access to wearableevents.com. Works in any agent that reads SKILL.md; the MCP server needs no sign-in."
 metadata:
   author: "WearableEvents"
-  version: "1.0.0"
+  version: "1.1.0"
   homepage: "https://wearableevents.com/apps"
 ---
 
