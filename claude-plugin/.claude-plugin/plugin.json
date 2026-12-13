@@ -39,5 +39,6 @@
       "type": "http",
       "url": "https://wearableevents.com/api/mcp"
     }
-  }
+  },
+  "icon": ".claude-plugin/icon.png"
 }
