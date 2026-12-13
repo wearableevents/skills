@@ -13,12 +13,6 @@ WearableEvents makes custom engraved wristbands for events: wood, stone and crys
 
 Every answer links to the same result on wearableevents.com with the numbers filled in, and from there to the 3D designer, where the band can be turned, engraved and sent for a free proof.
 
-## Install
-
-Add WearableEvents from the Claude plugin directory on claude.ai. Claude Code loads it from the same account.
-
-To connect the server alone, add a custom connector with the address `https://wearableevents.com/api/mcp` and no sign-in.
-
 ## What this sends where
 
 | Tool | Sends | To |
@@ -30,7 +24,7 @@ Nothing else is sent: no files, no account details, no conversation text. Detail
 
 ## Links
 
-- Install guide: https://wearableevents.com/apps
+- Guide: https://wearableevents.com/apps
 - Website: https://wearableevents.com/
 - Privacy: https://wearableevents.com/privacy
 - Terms: https://wearableevents.com/terms

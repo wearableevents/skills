@@ -2,11 +2,10 @@
 name: event-wristband-planner
 description: "Plans an order of custom engraved NFC event wristbands: the quantity for a guest count, the price per band, the total, the price breaks, what a budget buys, and the bead materials that match brand colors. Use when someone asks what custom wristbands or event bracelets cost for a number of guests, how many to order, how to stay inside a swag budget, or which beads match their brand, team or school colors. Returns the worked plan with figures from the WearableEvents price list and links to the calculator, the color matcher and the 3D designer."
 license: MIT
-compatibility: "Needs network access to wearableevents.com. Calls the WearableEvents MCP server that this plugin connects (https://wearableevents.com/api/mcp), which needs no sign-in."
+compatibility: "Calls the WearableEvents MCP server that this plugin connects, which needs no sign-in."
 metadata:
   author: "WearableEvents"
   version: "1.1.0"
-  homepage: "https://wearableevents.com/apps"
 ---
 
 # Event Wristband Planner
@@ -32,7 +31,7 @@ Ask one short question only when a price is wanted and the guest count is missin
 
 This plugin connects the WearableEvents MCP server, so two tools are available: `plan_wristband_order` and `match_brand_colors_to_beads`. Call them with the argument names listed under Tools below. They need no sign-in.
 
-When the tools are not available in this conversation, send the person to the tool pages, which run the same calculation in the browser: https://wearableevents.com/event-wristband-calculator and https://wearableevents.com/bracelet-color-matcher.
+When the tools are not available in this conversation, send the person to the Event Wristband Calculator and the Bracelet Color Matcher on the WearableEvents website, which run the same calculation in the browser.
 
 ## 3. Build the plan
 
@@ -47,8 +46,8 @@ When the tools are not available in this conversation, send the person to the to
 - Lead with the answer in one line: quantity, price per band, total.
 - Then the useful extras the tool returned: the cheaper larger order, what the budget buys, the next price breaks, the matched beads.
 - Say what every band includes (the tool lists it): engraving on both faces of the wood tag, the NFC chip sealed inside the wood tag, a free event page with a shared photo album and live photo wall, and a proof to approve before paying.
-- End with the link from the answer. It opens the same result on wearableevents.com with the numbers filled in; from there the 3D designer shows the band, and the organizer sends the design to the team for a free proof.
-- Prices are in US dollars. Orders over 1,000 bands get a custom quote: when `custom_quote` or `budget_custom_quote` is true, give the figure the tool returned and point to https://wearableevents.com/contact.
+- End with the link from the answer. It opens the same result on the WearableEvents website with the numbers filled in; from there the 3D designer shows the band, and the organizer sends the design to the team for a free proof.
+- Prices are in US dollars. Orders over 1,000 bands get a custom quote: when `custom_quote` or `budget_custom_quote` is true, give the figure the tool returned and point to the contact page on the WearableEvents website.
 
 For anything outside wristband planning, answer normally without the tools.
 
@@ -74,4 +73,4 @@ For anything outside wristband planning, answer normally without the tools.
 - **Event Wristband Calculator** (`plan_wristband_order`): inputs `guests` (required), `style` (`beaded` or `woven_cotton`), `bead_types`, `spares`, `budget_usd`. Returns the order plan, the price breaks, any larger order that costs less, what each band includes and a link to https://wearableevents.com/event-wristband-calculator with the numbers filled in.
 - **Bracelet Color Matcher** (`match_brand_colors_to_beads`): inputs `color_1` (required), `color_2`, `color_3`, `guests`. Returns the three closest beads for each color by CIEDE2000 color difference, the closest woven cotton color, a priced bead design and a link to https://wearableevents.com/bracelet-color-matcher with the colors filled in.
 
-Both tools are read-only calculations with no sign-in. Ordering happens on wearableevents.com: design the band in 3D, send it to the team, approve the proof, then pay.
+Both tools are read-only calculations with no sign-in. Ordering happens on the WearableEvents website: design the band in 3D, send it to the team, approve the proof, then pay.
