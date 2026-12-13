@@ -70,7 +70,7 @@ For anything outside wristband planning, answer normally without the tools.
 
 ## Tools
 
-- **Event Wristband Calculator** (`plan_wristband_order`): inputs `guests` (required), `style` (`beaded` or `woven_cotton`), `bead_types`, `spares`, `budget_usd`. Returns the order plan, the price breaks, any larger order that costs less, what each band includes and a link to https://wearableevents.com/event-wristband-calculator with the numbers filled in.
-- **Bracelet Color Matcher** (`match_brand_colors_to_beads`): inputs `color_1` (required), `color_2`, `color_3`, `guests`. Returns the three closest beads for each color by CIEDE2000 color difference, the closest woven cotton color, a priced bead design and a link to https://wearableevents.com/bracelet-color-matcher with the colors filled in.
+- **Event Wristband Calculator** (`plan_wristband_order`): inputs `guests` (required), `style` (`beaded` or `woven_cotton`), `bead_types`, `spares`, `budget_usd`. Returns the order plan, the price breaks, any larger order that costs less, what each band includes and a link to the calculator on the WearableEvents website with the numbers filled in.
+- **Bracelet Color Matcher** (`match_brand_colors_to_beads`): inputs `color_1` (required), `color_2`, `color_3`, `guests`. Returns the three closest beads for each color by CIEDE2000 color difference, the closest woven cotton color, a priced bead design and a link to the color matcher on the WearableEvents website with the colors filled in.
 
 Both tools are read-only calculations with no sign-in. Ordering happens on the WearableEvents website: design the band in 3D, send it to the team, approve the proof, then pay.
